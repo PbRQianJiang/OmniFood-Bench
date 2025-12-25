@@ -1,0 +1,10 @@
+美食数据下载报告
+==============================
+下载时间: 2025-12-21 23:16:20
+目标样本数: 1200
+成功下载: 1208 张图片
+失败数量: 386
+有效数据: 1208 条
+成功率: 75.8%
+图片目录: /root/autodl-tmp/food/food_datasets_1200/images
+数据文件: /root/autodl-tmp/food/food_datasets_1200/data/food_data_1200_samples.csv

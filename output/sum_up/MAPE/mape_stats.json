@@ -1,0 +1,146 @@
+{
+  "gpt-5.1": {
+    "estimation_ability_by_food_type": {
+      "Homemade food": {
+        "portion_size": 60.5446682946683,
+        "nutritional_profile": 49.16883435994818
+      },
+      "Restaurant food": {
+        "portion_size": 49.589814814814815,
+        "nutritional_profile": 40.88896116188696
+      },
+      "Packaged food": {
+        "portion_size": 75.35802469135803,
+        "nutritional_profile": 80.06864901037677
+      },
+      "Raw vegetables and fruits": {
+        "portion_size": 185.24451121080335,
+        "nutritional_profile": 122.72736969532808
+      },
+      "Others": {
+        "portion_size": 100.0,
+        "nutritional_profile": 43.333333333333336
+      }
+    }
+  },
+  "gemini-3-pro": {
+    "estimation_ability_by_food_type": {
+      "Homemade food": {
+        "portion_size": 74.99190238773572,
+        "nutritional_profile": 114.2810844392662
+      },
+      "Restaurant food": {
+        "portion_size": 57.53479689366787,
+        "nutritional_profile": 71.11669720257149
+      },
+      "Packaged food": {
+        "portion_size": 94.71604938271605,
+        "nutritional_profile": 167.92149339500332
+      },
+      "Raw vegetables and fruits": {
+        "portion_size": 196.20874401503613,
+        "nutritional_profile": 209.06638762877725
+      },
+      "Others": {
+        "portion_size": 100.0,
+        "nutritional_profile": 38.88888888888889
+      }
+    }
+  },
+  "claude-3-5-sonnet": {
+    "estimation_ability_by_food_type": {
+      "Homemade food": {
+        "portion_size": 51.60082742316785,
+        "nutritional_profile": 61.224452514596926
+      },
+      "Restaurant food": {
+        "portion_size": 47.42717717717718,
+        "nutritional_profile": 49.994607777315686
+      },
+      "Packaged food": {
+        "portion_size": 88.38065843621399,
+        "nutritional_profile": 88.6571101950714
+      },
+      "Raw vegetables and fruits": {
+        "portion_size": 146.51092727497223,
+        "nutritional_profile": 346.7018276021216
+      },
+      "Others": {
+        "portion_size": 0.0,
+        "nutritional_profile": 38.88888888888889
+      }
+    }
+  },
+  "qwen3-vl-8b-instruct": {
+    "estimation_ability_by_food_type": {
+      "Homemade food": {
+        "portion_size": 55.861777111777116,
+        "nutritional_profile": 102.20400818215825
+      },
+      "Restaurant food": {
+        "portion_size": 59.21556790955376,
+        "nutritional_profile": 64.39638203820721
+      },
+      "Packaged food": {
+        "portion_size": 83.57450980392157,
+        "nutritional_profile": 314.68328737443437
+      },
+      "Raw vegetables and fruits": {
+        "portion_size": 100.01822443757105,
+        "nutritional_profile": 262.00663925015266
+      },
+      "Others": {
+        "portion_size": 150.0,
+        "nutritional_profile": 76.66666666666667
+      }
+    }
+  },
+  "InternVL3_5-8B": {
+    "estimation_ability_by_food_type": {
+      "Homemade food": {
+        "portion_size": 63.96413308913309,
+        "nutritional_profile": 63.61479814674036
+      },
+      "Restaurant food": {
+        "portion_size": 62.56357629529799,
+        "nutritional_profile": 49.32182983226484
+      },
+      "Packaged food": {
+        "portion_size": 108.31356704297882,
+        "nutritional_profile": 216.75528550687233
+      },
+      "Raw vegetables and fruits": {
+        "portion_size": 140.9858368585118,
+        "nutritional_profile": 257.92244477868894
+      },
+      "Others": {
+        "portion_size": 150.0,
+        "nutritional_profile": 61.11111111111111
+      }
+    }
+  },
+  "Llama-3.2-11B-Vision-Instruct": {
+    "estimation_ability_by_food_type": {
+      "Homemade food": {
+        "portion_size": 67.5895424020424,
+        "nutritional_profile": 90.29472720307133
+      },
+      "Restaurant food": {
+        "portion_size": 62.918164120994305,
+        "nutritional_profile": 62.981346405600824
+      },
+      "Packaged food": {
+        "portion_size": 93.39134482075659,
+        "nutritional_profile": 406.0706585541439
+      },
+      "Raw vegetables and fruits": {
+        "portion_size": 129.09772085152125,
+        "nutritional_profile": 143.04914596787296
+      },
+      "Others": {
+        "portion_size": 25.0,
+        "nutritional_profile": 82.22222222222221
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+# Requirements for Food Dataset Evaluation System
+# Python 3.9 compatible
+
+# Core dependencies
+openai>=1.0.0,<2.0.0          # OpenAI API client for API-based models
+pillow>=9.0.0,<11.0.0         # Image processing
+requests>=2.28.0,<3.0.0       # HTTP requests
+
+# Deep Learning frameworks (for local models)
+torch>=2.0.0,<3.0.0           # PyTorch
+torchvision>=0.15.0,<1.0.0    # PyTorch vision utilities
+
+# Transformers and model utilities
+transformers>=4.30.0,<5.0.0   # HuggingFace Transformers
+accelerate>=0.20.0,<1.0.0     # Model acceleration
+sentencepiece>=0.1.99,<1.0.0  # Tokenization
+protobuf>=3.20.0,<5.0.0       # Protocol buffers
+einops>=0.6.0                 # Einstein operations (required by some VL models)
+
+# Model download (for ModelScope)
+modelscope>=1.9.0,<2.0.0      # ModelScope model download
+
+# Data processing
+numpy>=1.21.0,<2.0.0          # Numerical computing
+pandas>=1.3.0,<3.0.0          # Data manipulation (optional)
+
+# Utilities
+tqdm>=4.65.0,<5.0.0           # Progress bars
+

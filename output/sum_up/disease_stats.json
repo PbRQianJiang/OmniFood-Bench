@@ -1,0 +1,68 @@
+{
+  "claude-3-5-sonnet": {
+    "disease_prediction": {
+      "High Blood Lipids": 40.524193548387096,
+      "Obesity": 34.274193548387096,
+      "Chronic Kidney Disease": 37.096774193548384,
+      "Diabetes Mellitus": 28.62903225806452
+    },
+    "nutritional_profile": {
+      "avg": 9.837556723897151
+    }
+  },
+  "gemini-3-pro": {
+    "disease_prediction": {
+      "High Blood Lipids": 40.524193548387096,
+      "Obesity": 34.07258064516129,
+      "Chronic Kidney Disease": 39.314516129032256,
+      "Diabetes Mellitus": 26.61290322580645
+    },
+    "nutritional_profile": {
+      "avg": 17.470207952905277
+    }
+  },
+  "InternVL3_5-8B": {
+    "disease_prediction": {
+      "High Blood Lipids": 26.572847682119203,
+      "Obesity": 25.579470198675498,
+      "Chronic Kidney Disease": 31.374172185430467,
+      "Diabetes Mellitus": 20.198675496688743
+    },
+    "nutritional_profile": {
+      "avg": 10.07996180840257
+    }
+  },
+  "gpt-5.1": {
+    "disease_prediction": {
+      "High Blood Lipids": 45.564516129032256,
+      "Obesity": 30.040322580645164,
+      "Chronic Kidney Disease": 40.725806451612904,
+      "Diabetes Mellitus": 41.12903225806452
+    },
+    "nutritional_profile": {
+      "avg": 9.072522831270259
+    }
+  },
+  "qwen3-vl-8b-instruct": {
+    "disease_prediction": {
+      "High Blood Lipids": 44.78476821192053,
+      "Obesity": 30.960264900662253,
+      "Chronic Kidney Disease": 42.632450331125824,
+      "Diabetes Mellitus": 28.06291390728477
+    },
+    "nutritional_profile": {
+      "avg": 13.696345562546759
+    }
+  },
+  "Llama-3.2-11B-Vision-Instruct": {
+    "disease_prediction": {
+      "High Blood Lipids": 33.94039735099338,
+      "Obesity": 36.175496688741724,
+      "Chronic Kidney Disease": 46.109271523178805,
+      "Diabetes Mellitus": 29.718543046357617
+    },
+    "nutritional_profile": {
+      "avg": 14.846816369379928
+    }
+  }
+}

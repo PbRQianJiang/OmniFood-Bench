@@ -1,0 +1,58 @@
+[
+  {
+    "sample_id": 387,
+    "task": "basic_ability",
+    "type": "exception",
+    "model": "gemini-3-flash-preview",
+    "error_message": "Error code: 400 - {'error': {'message': 'Provided image is not valid.  (request id: 2025122313173815070966966790013)', 'type': 'upstream_error', 'param': '', 'code': 400}}"
+  },
+  {
+    "sample_id": 387,
+    "task": "portion_estimation",
+    "type": "exception",
+    "model": "gemini-3-flash-preview",
+    "error_message": "Error code: 400 - {'error': {'message': 'Provided image is not valid.  (request id: 2025122313181386991222454153509)', 'type': 'upstream_error', 'param': '', 'code': 400}}"
+  },
+  {
+    "sample_id": 387,
+    "task": "nutrition_profile",
+    "type": "exception",
+    "model": "gemini-3-flash-preview",
+    "error_message": "Error code: 400 - {'error': {'message': 'Provided image is not valid.  (request id: 2025122313183930527510235996607)', 'type': 'upstream_error', 'param': '', 'code': 400}}"
+  },
+  {
+    "sample_id": 387,
+    "task": "disease_recommendation",
+    "type": "exception",
+    "model": "gemini-3-flash-preview",
+    "error_message": "Error code: 400 - {'error': {'message': 'Provided image is not valid.  (request id: 2025122313190772362599357826314)', 'type': 'upstream_error', 'param': '', 'code': 400}}"
+  },
+  {
+    "sample_id": 425,
+    "task": "portion_estimation",
+    "type": "exception",
+    "model": "gemini-3-flash-preview",
+    "error_message": "Request timed out."
+  },
+  {
+    "sample_id": 444,
+    "task": "basic_ability",
+    "type": "exception",
+    "model": "gemini-3-flash-preview",
+    "error_message": "Request timed out."
+  },
+  {
+    "sample_id": 444,
+    "task": "nutrition_profile",
+    "type": "exception",
+    "model": "gemini-3-flash-preview",
+    "error_message": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>"
+  },
+  {
+    "sample_id": 444,
+    "task": "disease_recommendation",
+    "type": "exception",
+    "model": "gemini-3-flash-preview",
+    "error_message": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>"
+  }
+]
